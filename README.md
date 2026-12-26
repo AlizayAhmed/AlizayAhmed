@@ -88,15 +88,3 @@ At 10Pearls I built NOTIZ, a MERN notes application with authentication and CRUD
 | CSS | Knowledge Gate | [View](CERT_LINK_CSS) |
 | Prompt Engineering | Kurtosis Academy | [View](CERT_LINK_PROMPT) |
 
----
-
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AlizayAhmed&theme=github-dark&hide_border=true&area=true&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff" width="100%" alt="Contribution activity graph" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AlizayAhmed&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AlizayAhmed&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" height="165" alt="Top languages" />
-</p>
