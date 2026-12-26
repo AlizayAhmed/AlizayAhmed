@@ -50,7 +50,7 @@ At 10Pearls I built NOTIZ, a MERN notes application with authentication and CRUD
 
 - Bachelor of Engineering in Software Engineering (Expected 2027)
 - Final Year Student, CGPA: **3.784**
-- Focus: Full-Stack Development, AI Applications, Operating Systems, Software Architecture
+- Focus: Full-Stack Development, AI Applications, AI Security
 
 ---
 
