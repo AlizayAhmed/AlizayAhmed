@@ -78,13 +78,13 @@ At 10Pearls I built NOTIZ, a MERN notes application with authentication and CRUD
 
 | Certificate | Issuer | Credential |
 |---|---|---|
-| Oracle Cloud Infrastructure Certified Foundations Associate | Oracle, Nov 2026 | [View](CERT_LINK_OCI) |
-| Flutter Internship Certificate of Completion | DevelopersHub, Feb 2026 | [View](CERT_LINK_FLUTTER) |
-| Generative AI Training Program, Top Performer | PakAngels / HEC, Dec 2025 | [View](CERT_LINK_HEC_GENAI) |
-| Google UX Design Professional Certificate | Coursera, Nov 2024 | [View](CERT_LINK_GOOGLE_UX) |
-| Google AI Essentials | Coursera, Oct 2024 | [View](CERT_LINK_GOOGLE_AI) |
-| Power BI Hands-on Workshop (Appreciation) | CourseMe | [View](CERT_LINK_POWERBI) |
-| HTML | Knowledge Gate, Jan 2024 | [View](CERT_LINK_HTML) |
-| CSS | Knowledge Gate | [View](CERT_LINK_CSS) |
-| Prompt Engineering | Kurtosis Academy | [View](CERT_LINK_PROMPT) |
+| Oracle Cloud Infrastructure Certified Foundations Associate | Oracle, Nov 2026 | [View](https://github.com/AlizayAhmed/AlizayAhmed/blob/main/Certificates/OCI.pdf) |
+| Flutter Internship Certificate of Completion | DevelopersHub, Feb 2026 | [View](https://github.com/AlizayAhmed/AlizayAhmed/blob/main/Certificates/DevelopersHub_Flutter.pdf) |
+| Generative AI Training Program, Top Performer | PakAngels / HEC, Dec 2025 | [View](https://github.com/AlizayAhmed/AlizayAhmed/blob/main/Certificates/GenAI.pdf) |
+| Google UX Design Professional Certificate | Coursera, Nov 2024 | [View](https://github.com/AlizayAhmed/AlizayAhmed/blob/main/Certificates/GoogleUXDesignProfessionalCertificate_Badge20250315-26-xn1oco.pdf) |
+| Google AI Essentials | Coursera, Oct 2024 | [View](https://github.com/AlizayAhmed/AlizayAhmed/blob/main/Certificates/GoogleAIEssentials_Badge20250315-27-sq27g4.pdf) |
+| Power BI Hands-on Workshop (Appreciation) | CourseMe | [View](https://github.com/AlizayAhmed/AlizayAhmed/blob/main/Certificates/Alizay%20Ahmed_Power%20BI.pdf) |
+| HTML | Knowledge Gate, Jan 2024 | [View](https://github.com/AlizayAhmed/AlizayAhmed/blob/main/Certificates/HTML%20-%20KG%20coding.pdf) |
+| CSS | Knowledge Gate | [View](https://github.com/AlizayAhmed/AlizayAhmed/blob/main/Certificates/CSS_KG%20Coding.pdf) |
+| Prompt Engineering | Kurtosis Academy | [View](https://github.com/AlizayAhmed/AlizayAhmed/blob/main/Certificates/Prompt%20Engr.pdf) |
 
